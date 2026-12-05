@@ -1,0 +1,14 @@
+body { margin: 0; }
+a { color: #0B2545; text-decoration: none; }
+a:hover { color: #005A82; }
+
+/* mobile menu overlay (design: Mobil — Menyu) */
+.mm a { color: #FFFFFF; text-decoration: none; }
+.mm a:hover { color: #7FD3EA; }
+
+/* desktop artboards above 768px, dedicated mobile artboards below */
+.m-only { display: none; }
+@media (max-width: 767px) {
+  .d-only { display: none; }
+  .m-only { display: block; }
+}
