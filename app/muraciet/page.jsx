@@ -11,9 +11,7 @@ export default function ApplyPage() {
           <header style={{ borderBottom: "1px solid #E3E8EE", background: "#FFFFFF" }}>
             <div style={{ maxWidth: "1240px", margin: "0 auto", padding: "18px 24px", display: "flex", flexWrap: "wrap", gap: "16px 32px", alignItems: "center", justifyContent: "space-between" }}>
               <Link href="/" style={{ display: "flex", gap: "14px", alignItems: "center", minWidth: "0" }}>
-                <div style={{ width: "52px", height: "52px", borderRadius: "50%", border: "2px dashed #9AA8B8", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "10px", fontWeight: "600", color: "#5A6778", flexShrink: "0" }}>
-                  {"LOQO"}
-                </div>
+                <img src={(process.env.NEXT_PUBLIC_BASE_PATH || "") + "/logo.png"} alt="Ombudsman loqosu" style={{ width: "64px", height: "52px", objectFit: "contain", flexShrink: "0" }} />
                 {" "}
                 <div style={{ display: "flex", flexDirection: "column", gap: "2px" }}>
                   <span style={{ fontSize: "12px", fontWeight: "500", color: "#5A6778", letterSpacing: "0.02em" }}>
@@ -202,7 +200,7 @@ export default function ApplyPage() {
                     {"Başqa yolla müraciət"}
                   </h2>
                   {" "}
-                  <a href="#" style={{ color: "#FFFFFF", display: "flex", justifyContent: "space-between", padding: "12px 0", borderBottom: "1px solid #284466", fontSize: "15px" }}>
+                  <a href="https://www.e-gov.az" style={{ color: "#FFFFFF", display: "flex", justifyContent: "space-between", padding: "12px 0", borderBottom: "1px solid #284466", fontSize: "15px" }}>
                     {"e-Hökumət portalı"}
                     <span aria-hidden="true">
                       {"→"}
@@ -217,7 +215,7 @@ export default function ApplyPage() {
                   </span>
                   {" "}
                   <span style={{ padding: "12px 0 0", fontSize: "14px", color: "#C9D6E5", lineHeight: "1.55" }}>
-                    {"Şəxsən: Bakı, Üzeyir Hacıbəyov küç. 80, Hökumət evi, II Ala qapı. B.e.–Cümə, 09:00–18:00"}
+                    {"Şəxsən: Bakı, Üzeyir Hacıbəyli küç. 80, Hökumət evi, II Ala qapı. B.e.–Cümə, 09:00–18:00"}
                   </span>
                 </div>
                 {" "}
@@ -234,7 +232,7 @@ export default function ApplyPage() {
                       {"Əlinizdə olan sənədlərin surətlərini əlavə edin."}
                     </li>
                     <li>
-                      {"[MÜRACİƏT ŞƏRTLƏRİ — rəsmi qaydalardan əlavə edin]"}
+                      {"Şikayət hüququn pozulduğu gündən və ya bundan xəbər tutduğunuz gündən bir il müddətində verilir; anonim şikayətlərə və məhkəmədə baxılan işlərə baxılmır."}
                     </li>
                   </ul>
                 </div>

@@ -7,7 +7,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 from html2jsx import parse, emit, Node  # noqa: E402
 
 D = "/home/claude/design"
-OUT = "/home/claude/site/app"
+OUT = "/home/claude/redesignforombd/app"
 
 
 def strip_style(node, props, extra=""):

@@ -29,7 +29,7 @@ export default function HomePage() {
                   {"Əlçatan versiya"}
                 </a>
                 {" "}
-                <a href="#" style={{ color: "#DCE6F2" }}>
+                <a href="https://ombudsman.az/az/live" style={{ color: "#DCE6F2" }}>
                   {"Canlı yayım"}
                 </a>
                 {" "}
@@ -46,11 +46,9 @@ export default function HomePage() {
           </div>
           {" "}
           <header style={{ borderBottom: "1px solid #E3E8EE", background: "#FFFFFF" }}>
-            <div style={{ maxWidth: "1240px", margin: "0 auto", padding: "18px 24px", display: "flex", flexWrap: "wrap", gap: "16px 32px", alignItems: "center", justifyContent: "space-between" }}>
+            <div style={{ maxWidth: "1240px", margin: "0 auto", padding: "18px 24px", display: "flex", flexWrap: "wrap", gap: "16px 24px", alignItems: "center", justifyContent: "space-between" }}>
               <a href="#" style={{ display: "flex", gap: "14px", alignItems: "center", minWidth: "0" }}>
-                <div style={{ width: "52px", height: "52px", borderRadius: "50%", border: "2px dashed #9AA8B8", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "10px", fontWeight: "600", color: "#5A6778", flexShrink: "0" }}>
-                  {"LOQO"}
-                </div>
+                <img src={(process.env.NEXT_PUBLIC_BASE_PATH || "") + "/logo.png"} alt="Ombudsman loqosu" style={{ width: "64px", height: "52px", objectFit: "contain", flexShrink: "0" }} />
                 {" "}
                 <div style={{ display: "flex", flexDirection: "column", gap: "2px" }}>
                   <span style={{ fontSize: "12px", fontWeight: "500", color: "#5A6778", letterSpacing: "0.02em" }}>
@@ -63,16 +61,16 @@ export default function HomePage() {
                 </div>
               </a>
               {" "}
-              <nav aria-label="Əsas menyu" style={{ display: "flex", flexWrap: "wrap", gap: "4px 26px", alignItems: "center", fontSize: "15px", fontWeight: "500" }}>
+              <nav aria-label="Əsas menyu" style={{ display: "flex", flexWrap: "wrap", gap: "4px 22px", alignItems: "center", fontSize: "15px", fontWeight: "500" }}>
                 <Link href="/haqqinda/">
                   {"Ombudsman"}
                 </Link>
                 {" "}
-                <a href="#">
+                <a href="https://ombudsman.az/az/pages/41">
                   {"Fəaliyyət"}
                 </a>
                 {" "}
-                <a href="#">
+                <a href="https://ombudsman.az/az/pages/165">
                   {"Sənədlər"}
                 </a>
                 {" "}
@@ -80,9 +78,9 @@ export default function HomePage() {
                   {"Xəbərlər"}
                 </Link>
                 {" "}
-                <a href="#">
+                <Link href="/elaqe/">
                   {"Regional mərkəzlər"}
-                </a>
+                </Link>
                 {" "}
                 <Link href="/elaqe/">
                   {"Əlaqə"}
@@ -138,7 +136,7 @@ export default function HomePage() {
                   {"Müraciət yolları"}
                 </h2>
                 {" "}
-                <a href="#" style={{ display: "flex", gap: "14px", alignItems: "center", padding: "14px", borderRadius: "12px", background: "#F3F6F9" }}>
+                <a href="https://www.e-gov.az" style={{ display: "flex", gap: "14px", alignItems: "center", padding: "14px", borderRadius: "12px", background: "#F3F6F9" }}>
                   <span style={{ width: "42px", height: "42px", borderRadius: "10px", background: "#E1EEF5", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: "0" }}>
                     <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#005A82" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                       <rect x="3" y="4" width="18" height="14" rx="2" />
@@ -231,7 +229,7 @@ export default function HomePage() {
               </div>
               {" "}
               <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))", gap: "16px" }}>
-                <a href="#" style={{ background: "#FFFFFF", border: "1px solid #E3E8EE", borderRadius: "14px", padding: "22px", display: "flex", flexDirection: "column", gap: "10px" }}>
+                <a href="https://ombudsman.az/az/pages/18" style={{ background: "#FFFFFF", border: "1px solid #E3E8EE", borderRadius: "14px", padding: "22px", display: "flex", flexDirection: "column", gap: "10px" }}>
                   <span style={{ fontSize: "17px", fontWeight: "700", color: "#0B2545" }}>
                     {"Uşaqlar"}
                   </span>
@@ -240,7 +238,7 @@ export default function HomePage() {
                   </span>
                 </a>
                 {" "}
-                <a href="#" style={{ background: "#FFFFFF", border: "1px solid #E3E8EE", borderRadius: "14px", padding: "22px", display: "flex", flexDirection: "column", gap: "10px" }}>
+                <a href="https://ombudsman.az/az/pages/17" style={{ background: "#FFFFFF", border: "1px solid #E3E8EE", borderRadius: "14px", padding: "22px", display: "flex", flexDirection: "column", gap: "10px" }}>
                   <span style={{ fontSize: "17px", fontWeight: "700", color: "#0B2545" }}>
                     {"Qadınlar"}
                   </span>
@@ -249,7 +247,7 @@ export default function HomePage() {
                   </span>
                 </a>
                 {" "}
-                <a href="#" style={{ background: "#FFFFFF", border: "1px solid #E3E8EE", borderRadius: "14px", padding: "22px", display: "flex", flexDirection: "column", gap: "10px" }}>
+                <a href="https://ombudsman.az/az/pages/20" style={{ background: "#FFFFFF", border: "1px solid #E3E8EE", borderRadius: "14px", padding: "22px", display: "flex", flexDirection: "column", gap: "10px" }}>
                   <span style={{ fontSize: "17px", fontWeight: "700", color: "#0B2545" }}>
                     {"Əlilliyi olan şəxslər"}
                   </span>
@@ -258,7 +256,7 @@ export default function HomePage() {
                   </span>
                 </a>
                 {" "}
-                <a href="#" style={{ background: "#FFFFFF", border: "1px solid #E3E8EE", borderRadius: "14px", padding: "22px", display: "flex", flexDirection: "column", gap: "10px" }}>
+                <a href="https://ombudsman.az/az/pages/19" style={{ background: "#FFFFFF", border: "1px solid #E3E8EE", borderRadius: "14px", padding: "22px", display: "flex", flexDirection: "column", gap: "10px" }}>
                   <span style={{ fontSize: "17px", fontWeight: "700", color: "#0B2545" }}>
                     {"Yaşlılar"}
                   </span>
@@ -267,7 +265,7 @@ export default function HomePage() {
                   </span>
                 </a>
                 {" "}
-                <a href="#" style={{ background: "#FFFFFF", border: "1px solid #E3E8EE", borderRadius: "14px", padding: "22px", display: "flex", flexDirection: "column", gap: "10px" }}>
+                <a href="https://ombudsman.az/az/pages/16" style={{ background: "#FFFFFF", border: "1px solid #E3E8EE", borderRadius: "14px", padding: "22px", display: "flex", flexDirection: "column", gap: "10px" }}>
                   <span style={{ fontSize: "17px", fontWeight: "700", color: "#0B2545" }}>
                     {"Hərbi qulluqçular"}
                   </span>
@@ -276,7 +274,7 @@ export default function HomePage() {
                   </span>
                 </a>
                 {" "}
-                <a href="#" style={{ background: "#FFFFFF", border: "1px solid #E3E8EE", borderRadius: "14px", padding: "22px", display: "flex", flexDirection: "column", gap: "10px" }}>
+                <a href="https://ombudsman.az/az/pages/21" style={{ background: "#FFFFFF", border: "1px solid #E3E8EE", borderRadius: "14px", padding: "22px", display: "flex", flexDirection: "column", gap: "10px" }}>
                   <span style={{ fontSize: "17px", fontWeight: "700", color: "#0B2545" }}>
                     {"Şəhid ailələri və veteranlar"}
                   </span>
@@ -285,7 +283,7 @@ export default function HomePage() {
                   </span>
                 </a>
                 {" "}
-                <a href="#" style={{ background: "#FFFFFF", border: "1px solid #E3E8EE", borderRadius: "14px", padding: "22px", display: "flex", flexDirection: "column", gap: "10px" }}>
+                <a href="https://ombudsman.az/az/pages/15" style={{ background: "#FFFFFF", border: "1px solid #E3E8EE", borderRadius: "14px", padding: "22px", display: "flex", flexDirection: "column", gap: "10px" }}>
                   <span style={{ fontSize: "17px", fontWeight: "700", color: "#0B2545" }}>
                     {"Azadlıqdan məhrum edilmiş şəxslər"}
                   </span>
@@ -294,7 +292,7 @@ export default function HomePage() {
                   </span>
                 </a>
                 {" "}
-                <a href="#" style={{ background: "#FFFFFF", border: "1px solid #E3E8EE", borderRadius: "14px", padding: "22px", display: "flex", flexDirection: "column", gap: "10px" }}>
+                <a href="https://ombudsman.az/az/pages/14" style={{ background: "#FFFFFF", border: "1px solid #E3E8EE", borderRadius: "14px", padding: "22px", display: "flex", flexDirection: "column", gap: "10px" }}>
                   <span style={{ fontSize: "17px", fontWeight: "700", color: "#0B2545" }}>
                     {"Qaçqınlar və miqrantlar"}
                   </span>
@@ -320,8 +318,8 @@ export default function HomePage() {
               {" "}
               <div style={{ display: "flex", flexWrap: "wrap", gap: "32px" }}>
                 <Link href="/xeber/" style={{ flex: "999 1 480px", minWidth: "0", display: "flex", flexDirection: "column", gap: "18px" }}>
-                  <div style={{ aspectRatio: "16 / 9", borderRadius: "16px", background: "#E6ECF2", border: "1px dashed #A9B6C4", display: "flex", alignItems: "center", justifyContent: "center", color: "#5A6778", fontSize: "14px" }}>
-                    {"[Xəbər fotosu]"}
+                  <div style={{ aspectRatio: "16 / 9", borderRadius: "16px", background: "linear-gradient(135deg, #0B2545 0%, #1D4E89 100%)", display: "flex", alignItems: "center", justifyContent: "center" }}>
+                    <img src={(process.env.NEXT_PUBLIC_BASE_PATH || "") + "/logo.png"} alt="" aria-hidden="true" style={{ width: "34%", maxWidth: "220px", opacity: "0.22" }} />
                   </div>
                   {" "}
                   <span style={{ fontSize: "13px", fontWeight: "600", color: "#005A82" }}>
@@ -329,53 +327,53 @@ export default function HomePage() {
                   </span>
                   {" "}
                   <span style={{ fontSize: "26px", fontWeight: "700", lineHeight: "1.3", color: "#0B2545" }}>
-                    {"Ombudsman Albaniya Ombudsmanı ilə görüşüb"}
+                    {"Azərbaycan və Albaniya Ombudsmanları əməkdaşlığın genişləndirilməsi məsələlərini müzakirə ediblər"}
                   </span>
                 </Link>
                 {" "}
                 <div style={{ flex: "1 1 340px", minWidth: "0", display: "flex", flexDirection: "column" }}>
-                  <a href="#" style={{ display: "flex", flexDirection: "column", gap: "6px", padding: "18px 0", borderBottom: "1px solid #E3E8EE" }}>
+                  <a href="https://ombudsman.az/az/news/2626" style={{ display: "flex", flexDirection: "column", gap: "6px", padding: "18px 0", borderBottom: "1px solid #E3E8EE" }}>
                     <span style={{ fontSize: "13px", color: "#5A6778" }}>
-                      {"04.12.2026"}
+                      {"04.12.2026 · Əlilliyi olan şəxslər"}
                     </span>
                     <span style={{ fontSize: "16px", fontWeight: "600", lineHeight: "1.45", color: "#0B2545" }}>
-                      {"Şəki Reabilitasiya Mərkəzində Beynəlxalq Əlilliyi olan Şəxslər Günü ilə bağlı tədbir keçirilib"}
+                      {"Beynəlxalq Əlilliyi olan Şəxslər Günü ilə bağlı tədbir keçirilib"}
                     </span>
                   </a>
                   {" "}
-                  <a href="#" style={{ display: "flex", flexDirection: "column", gap: "6px", padding: "18px 0", borderBottom: "1px solid #E3E8EE" }}>
+                  <a href="https://ombudsman.az/az/news/2627" style={{ display: "flex", flexDirection: "column", gap: "6px", padding: "18px 0", borderBottom: "1px solid #E3E8EE" }}>
                     <span style={{ fontSize: "13px", color: "#5A6778" }}>
-                      {"04.12.2026"}
+                      {"04.12.2026 · Beynəlxalq əməkdaşlıq"}
                     </span>
                     <span style={{ fontSize: "16px", fontWeight: "600", lineHeight: "1.45", color: "#0B2545" }}>
-                      {"Beynəlxalq Dekolonizasiya Cəbhəsinin nümayəndə heyəti ilə görüş"}
+                      {"Ombudsman Aparatında Beynəlxalq Dekolonizasiya Cəbhəsinin nümayəndə heyəti ilə görüş keçirilib"}
                     </span>
                   </a>
                   {" "}
-                  <a href="#" style={{ display: "flex", flexDirection: "column", gap: "6px", padding: "18px 0", borderBottom: "1px solid #E3E8EE" }}>
+                  <a href="https://ombudsman.az/az/news/2625" style={{ display: "flex", flexDirection: "column", gap: "6px", padding: "18px 0", borderBottom: "1px solid #E3E8EE" }}>
                     <span style={{ fontSize: "13px", color: "#5A6778" }}>
                       {"03.12.2026 · Milli Preventiv Mexanizm"}
                     </span>
                     <span style={{ fontSize: "16px", fontWeight: "600", lineHeight: "1.45", color: "#0B2545" }}>
-                      {"Penitensiar Xidmətin 7 saylı cəzaçəkmə müəssisəsinə baxış"}
+                      {"Milli Preventiv Mexanizm fəaliyyəti çərçivəsində Penitensiar Xidmətin 7 saylı cəzaçəkmə müəssisəsinə başçəkmə keçirilib"}
                     </span>
                   </a>
                   {" "}
-                  <a href="#" style={{ display: "flex", flexDirection: "column", gap: "6px", padding: "18px 0", borderBottom: "1px solid #E3E8EE" }}>
+                  <a href="https://ombudsman.az/az/news/2624" style={{ display: "flex", flexDirection: "column", gap: "6px", padding: "18px 0", borderBottom: "1px solid #E3E8EE" }}>
                     <span style={{ fontSize: "13px", color: "#5A6778" }}>
-                      {"02.12.2026"}
+                      {"02.12.2026 · Beynəlxalq əməkdaşlıq"}
                     </span>
                     <span style={{ fontSize: "16px", fontWeight: "600", lineHeight: "1.45", color: "#0B2545" }}>
-                      {"Honq-Konqda Asiya Ombudsman Assosiasiyasının 30 illik sammitində iştirak"}
+                      {"Ombudsman Səbinə Əliyeva AOA-nın 30 illiyinə həsr olunmuş Beynəlxalq Sammitdə və İdarə Heyətinin 27-ci iclasında iştirak edib"}
                     </span>
                   </a>
                   {" "}
-                  <a href="#" style={{ display: "flex", flexDirection: "column", gap: "6px", padding: "18px 0" }}>
+                  <a href="https://ombudsman.az/az/news/2623" style={{ display: "flex", flexDirection: "column", gap: "6px", padding: "18px 0" }}>
                     <span style={{ fontSize: "13px", color: "#5A6778" }}>
-                      {"01.12.2026"}
+                      {"01.12.2026 · Beynəlxalq əməkdaşlıq"}
                     </span>
                     <span style={{ fontSize: "16px", fontWeight: "600", lineHeight: "1.45", color: "#0B2545" }}>
-                      {"Honq-Konq ombudsmanları ilə Anlaşma Memorandumu imzalanıb"}
+                      {"Azərbaycan və Honkonq ombudsmanları arasında Anlaşma Memorandumu imzalanıb"}
                     </span>
                   </a>
                 </div>
@@ -396,7 +394,7 @@ export default function HomePage() {
               </div>
               {" "}
               <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))", gap: "16px" }}>
-                <a href="#" style={{ background: "#0B2545", color: "#FFFFFF", borderRadius: "14px", padding: "26px", display: "flex", flexDirection: "column", gap: "12px", minHeight: "170px", boxSizing: "border-box" }}>
+                <a href="https://ombudsman.az/az/category/news/9" style={{ background: "#0B2545", color: "#FFFFFF", borderRadius: "14px", padding: "26px", display: "flex", flexDirection: "column", gap: "12px", minHeight: "170px", boxSizing: "border-box" }}>
                   <span style={{ fontSize: "12px", fontWeight: "600", letterSpacing: "0.1em", color: "#7FD3EA" }}>
                     {"MPM"}
                   </span>
@@ -408,7 +406,7 @@ export default function HomePage() {
                   </span>
                 </a>
                 {" "}
-                <a href="#" style={{ background: "#0B2545", color: "#FFFFFF", borderRadius: "14px", padding: "26px", display: "flex", flexDirection: "column", gap: "12px", minHeight: "170px", boxSizing: "border-box" }}>
+                <a href="https://ombudsman.az/az/pages/167" style={{ background: "#0B2545", color: "#FFFFFF", borderRadius: "14px", padding: "26px", display: "flex", flexDirection: "column", gap: "12px", minHeight: "170px", boxSizing: "border-box" }}>
                   <span style={{ fontSize: "12px", fontWeight: "600", letterSpacing: "0.1em", color: "#7FD3EA" }}>
                     {"MMM"}
                   </span>
@@ -420,7 +418,7 @@ export default function HomePage() {
                   </span>
                 </a>
                 {" "}
-                <a href="#" style={{ background: "#0B2545", color: "#FFFFFF", borderRadius: "14px", padding: "26px", display: "flex", flexDirection: "column", gap: "12px", minHeight: "170px", boxSizing: "border-box" }}>
+                <a href="https://ombudsman.az/az/pages/13" style={{ background: "#0B2545", color: "#FFFFFF", borderRadius: "14px", padding: "26px", display: "flex", flexDirection: "column", gap: "12px", minHeight: "170px", boxSizing: "border-box" }}>
                   <span style={{ fontSize: "12px", fontWeight: "600", letterSpacing: "0.1em", color: "#7FD3EA" }}>
                     {"MƏLUMAT"}
                   </span>
@@ -432,7 +430,7 @@ export default function HomePage() {
                   </span>
                 </a>
                 {" "}
-                <a href="#" style={{ background: "#0B2545", color: "#FFFFFF", borderRadius: "14px", padding: "26px", display: "flex", flexDirection: "column", gap: "12px", minHeight: "170px", boxSizing: "border-box" }}>
+                <a href="https://ombudsman.az/az/pages/41" style={{ background: "#0B2545", color: "#FFFFFF", borderRadius: "14px", padding: "26px", display: "flex", flexDirection: "column", gap: "12px", minHeight: "170px", boxSizing: "border-box" }}>
                   <span style={{ fontSize: "12px", fontWeight: "600", letterSpacing: "0.1em", color: "#7FD3EA" }}>
                     {"BƏRABƏRLİK"}
                   </span>
@@ -459,7 +457,7 @@ export default function HomePage() {
                 </p>
                 {" "}
                 <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(180px, 1fr))", gap: "12px" }}>
-                  <a href="#" style={{ border: "1px solid #E3E8EE", borderRadius: "12px", padding: "16px", display: "flex", flexDirection: "column", gap: "4px" }}>
+                  <a href="https://ombudsman.az/az/elaqe" style={{ border: "1px solid #E3E8EE", borderRadius: "12px", padding: "16px", display: "flex", flexDirection: "column", gap: "4px" }}>
                     <strong style={{ fontSize: "15px", color: "#0B2545" }}>
                       {"Bakı"}
                     </strong>
@@ -468,7 +466,7 @@ export default function HomePage() {
                     </span>
                   </a>
                   {" "}
-                  <a href="#" style={{ border: "1px solid #E3E8EE", borderRadius: "12px", padding: "16px", display: "flex", flexDirection: "column", gap: "4px" }}>
+                  <a href="https://ombudsman.az/az/elaqe?region=ganja" style={{ border: "1px solid #E3E8EE", borderRadius: "12px", padding: "16px", display: "flex", flexDirection: "column", gap: "4px" }}>
                     <strong style={{ fontSize: "15px", color: "#0B2545" }}>
                       {"Gəncə"}
                     </strong>
@@ -477,7 +475,7 @@ export default function HomePage() {
                     </span>
                   </a>
                   {" "}
-                  <a href="#" style={{ border: "1px solid #E3E8EE", borderRadius: "12px", padding: "16px", display: "flex", flexDirection: "column", gap: "4px" }}>
+                  <a href="https://ombudsman.az/az/elaqe?region=sheki" style={{ border: "1px solid #E3E8EE", borderRadius: "12px", padding: "16px", display: "flex", flexDirection: "column", gap: "4px" }}>
                     <strong style={{ fontSize: "15px", color: "#0B2545" }}>
                       {"Şəki"}
                     </strong>
@@ -486,7 +484,7 @@ export default function HomePage() {
                     </span>
                   </a>
                   {" "}
-                  <a href="#" style={{ border: "1px solid #E3E8EE", borderRadius: "12px", padding: "16px", display: "flex", flexDirection: "column", gap: "4px" }}>
+                  <a href="https://ombudsman.az/az/elaqe?region=masalli" style={{ border: "1px solid #E3E8EE", borderRadius: "12px", padding: "16px", display: "flex", flexDirection: "column", gap: "4px" }}>
                     <strong style={{ fontSize: "15px", color: "#0B2545" }}>
                       {"Masallı"}
                     </strong>
@@ -495,7 +493,7 @@ export default function HomePage() {
                     </span>
                   </a>
                   {" "}
-                  <a href="#" style={{ border: "1px solid #E3E8EE", borderRadius: "12px", padding: "16px", display: "flex", flexDirection: "column", gap: "4px" }}>
+                  <a href="https://ombudsman.az/az/elaqe?region=guba" style={{ border: "1px solid #E3E8EE", borderRadius: "12px", padding: "16px", display: "flex", flexDirection: "column", gap: "4px" }}>
                     <strong style={{ fontSize: "15px", color: "#0B2545" }}>
                       {"Quba"}
                     </strong>
@@ -504,7 +502,7 @@ export default function HomePage() {
                     </span>
                   </a>
                   {" "}
-                  <a href="#" style={{ border: "1px solid #E3E8EE", borderRadius: "12px", padding: "16px", display: "flex", flexDirection: "column", gap: "4px" }}>
+                  <a href="https://ombudsman.az/az/elaqe?region=karabakh" style={{ border: "1px solid #E3E8EE", borderRadius: "12px", padding: "16px", display: "flex", flexDirection: "column", gap: "4px" }}>
                     <strong style={{ fontSize: "15px", color: "#0B2545" }}>
                       {"Qarabağ"}
                     </strong>
@@ -513,12 +511,12 @@ export default function HomePage() {
                     </span>
                   </a>
                   {" "}
-                  <a href="#" style={{ border: "1px solid #E3E8EE", borderRadius: "12px", padding: "16px", display: "flex", flexDirection: "column", gap: "4px" }}>
+                  <a href="https://ombudsman.az/az/elaqe?region=nakhchivan" style={{ border: "1px solid #E3E8EE", borderRadius: "12px", padding: "16px", display: "flex", flexDirection: "column", gap: "4px" }}>
                     <strong style={{ fontSize: "15px", color: "#0B2545" }}>
                       {"Naxçıvan"}
                     </strong>
                     <span style={{ fontSize: "13px", color: "#5A6778" }}>
-                      {"Naxçıvan MR"}
+                      {"Naxçıvan regional mərkəzi"}
                     </span>
                   </a>
                 </div>
@@ -534,35 +532,35 @@ export default function HomePage() {
                 </p>
                 {" "}
                 <div style={{ display: "flex", flexDirection: "column", borderTop: "1px solid #E3E8EE" }}>
-                  <a href="#" style={{ display: "flex", justifyContent: "space-between", alignItems: "center", padding: "18px 4px", borderBottom: "1px solid #E3E8EE", fontSize: "16px", fontWeight: "600", color: "#0B2545" }}>
+                  <a href="https://ombudsman.az/az/pages/165" style={{ display: "flex", justifyContent: "space-between", alignItems: "center", padding: "18px 4px", borderBottom: "1px solid #E3E8EE", fontSize: "16px", fontWeight: "600", color: "#0B2545" }}>
                     {"İllik məruzələr"}
                     <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#005A82" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                       <path d="M5 12h14M13 6l6 6-6 6" />
                     </svg>
                   </a>
                   {" "}
-                  <a href="#" style={{ display: "flex", justifyContent: "space-between", alignItems: "center", padding: "18px 4px", borderBottom: "1px solid #E3E8EE", fontSize: "16px", fontWeight: "600", color: "#0B2545" }}>
+                  <a href="https://ombudsman.az/az/pages/165" style={{ display: "flex", justifyContent: "space-between", alignItems: "center", padding: "18px 4px", borderBottom: "1px solid #E3E8EE", fontSize: "16px", fontWeight: "600", color: "#0B2545" }}>
                     {"Tematik məruzələr"}
                     <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#005A82" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                       <path d="M5 12h14M13 6l6 6-6 6" />
                     </svg>
                   </a>
                   {" "}
-                  <a href="#" style={{ display: "flex", justifyContent: "space-between", alignItems: "center", padding: "18px 4px", borderBottom: "1px solid #E3E8EE", fontSize: "16px", fontWeight: "600", color: "#0B2545" }}>
+                  <a href="https://ombudsman.az/az/pages/165" style={{ display: "flex", justifyContent: "space-between", alignItems: "center", padding: "18px 4px", borderBottom: "1px solid #E3E8EE", fontSize: "16px", fontWeight: "600", color: "#0B2545" }}>
                     {"Bəyanatlar"}
                     <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#005A82" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                       <path d="M5 12h14M13 6l6 6-6 6" />
                     </svg>
                   </a>
                   {" "}
-                  <a href="#" style={{ display: "flex", justifyContent: "space-between", alignItems: "center", padding: "18px 4px", borderBottom: "1px solid #E3E8EE", fontSize: "16px", fontWeight: "600", color: "#0B2545" }}>
+                  <a href="https://ombudsman.az/az/pages/165" style={{ display: "flex", justifyContent: "space-between", alignItems: "center", padding: "18px 4px", borderBottom: "1px solid #E3E8EE", fontSize: "16px", fontWeight: "600", color: "#0B2545" }}>
                     {"Faktaraşdırıcı missiyaların hesabatları"}
                     <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#005A82" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                       <path d="M5 12h14M13 6l6 6-6 6" />
                     </svg>
                   </a>
                   {" "}
-                  <a href="#" style={{ display: "flex", justifyContent: "space-between", alignItems: "center", padding: "18px 4px", borderBottom: "1px solid #E3E8EE", fontSize: "16px", fontWeight: "600", color: "#0B2545" }}>
+                  <a href="https://ombudsman.az/az/pages/170" style={{ display: "flex", justifyContent: "space-between", alignItems: "center", padding: "18px 4px", borderBottom: "1px solid #E3E8EE", fontSize: "16px", fontWeight: "600", color: "#0B2545" }}>
                     {"Nəşrlər və elektron kitabxana"}
                     <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#005A82" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                       <path d="M5 12h14M13 6l6 6-6 6" />
@@ -580,19 +578,19 @@ export default function HomePage() {
               </span>
               {" "}
               <div style={{ display: "flex", flexWrap: "wrap", gap: "12px 36px", fontSize: "16px", fontWeight: "700", color: "#4A5565" }}>
-                <a href="#" style={{ color: "#4A5565" }}>
+                <a href="https://www.ohchr.org" style={{ color: "#4A5565" }}>
                   {"BMT İHAK"}
                 </a>
-                <a href="#" style={{ color: "#4A5565" }}>
+                <a href="https://ganhri.org" style={{ color: "#4A5565" }}>
                   {"GANHRI"}
                 </a>
-                <a href="#" style={{ color: "#4A5565" }}>
+                <a href="https://ennhri.org" style={{ color: "#4A5565" }}>
                   {"ENNHRI"}
                 </a>
-                <a href="#" style={{ color: "#4A5565" }}>
+                <a href="https://www.theioi.org" style={{ color: "#4A5565" }}>
                   {"IOI"}
                 </a>
-                <a href="#" style={{ color: "#4A5565" }}>
+                <a href="https://www.asianombudsman.com" style={{ color: "#4A5565" }}>
                   {"AOA"}
                 </a>
                 <a href="#" style={{ color: "#4A5565" }}>
@@ -611,7 +609,7 @@ export default function HomePage() {
                   </span>
                   {" "}
                   <span style={{ fontSize: "14px", lineHeight: "1.6" }}>
-                    {"AZ 1000, Bakı şəhəri, Üzeyir Hacıbəyov küç. 80, Hökumət evi, II Ala qapı (Vətəndaşların Qəbul Mərkəzi)"}
+                    {"AZ 1000, Bakı şəhəri, Üzeyir Hacıbəyli küç. 80, Hökumət evi, II Ala qapı (Vətəndaşların Qəbul Mərkəzi)"}
                   </span>
                 </div>
                 {" "}
@@ -635,11 +633,11 @@ export default function HomePage() {
                     {"(+99412) 498 23 65"}
                   </span>
                   {" "}
-                  <a href="#" style={{ color: "#FFFFFF" }}>
+                  <a href="mailto:ombudsman@ombudsman.az" style={{ color: "#FFFFFF" }}>
                     {"ombudsman@ombudsman.az"}
                   </a>
                   {" "}
-                  <a href="#" style={{ color: "#FFFFFF" }}>
+                  <a href="mailto:apparat@ombudsman.az" style={{ color: "#FFFFFF" }}>
                     {"apparat@ombudsman.az"}
                   </a>
                 </div>
@@ -699,7 +697,7 @@ export default function HomePage() {
               {" "}
               <div style={{ borderTop: "1px solid #284466", paddingTop: "22px", display: "flex", flexWrap: "wrap", gap: "12px", justifyContent: "space-between", fontSize: "13px" }}>
                 <span>
-                  {"© 2026 Ombudsman Aparatı"}
+                  {"© 2002–2026 Ombudsman. Bütün hüquqlar qorunur."}
                 </span>
                 {" "}
                 <span>

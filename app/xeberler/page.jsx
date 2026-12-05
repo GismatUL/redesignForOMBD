@@ -37,9 +37,7 @@ export default function NewsPage() {
         <header style={{ borderBottom: "1px solid #E3E8EE" }}>
           <div style={{ maxWidth: "1240px", margin: "0 auto", padding: "18px 24px", display: "flex", flexWrap: "wrap", gap: "16px 32px", alignItems: "center", justifyContent: "space-between" }}>
             <Link href="/" style={{ display: "flex", gap: "14px", alignItems: "center" }}>
-              <div style={{ width: "52px", height: "52px", borderRadius: "50%", border: "2px dashed #9AA8B8", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "10px", fontWeight: "600", color: "#5A6778", flexShrink: "0" }}>
-                {"LOQO"}
-              </div>
+              <img src={(process.env.NEXT_PUBLIC_BASE_PATH || "") + "/logo.png"} alt="Ombudsman loqosu" style={{ width: "64px", height: "52px", objectFit: "contain", flexShrink: "0" }} />
               {" "}
               <div style={{ display: "flex", flexDirection: "column", gap: "2px" }}>
                 <span style={{ fontSize: "12px", fontWeight: "500", color: "#5A6778" }}>
@@ -56,11 +54,11 @@ export default function NewsPage() {
                 {"Ombudsman"}
               </Link>
               {" "}
-              <a href="#">
+              <a href="https://ombudsman.az/az/pages/41">
                 {"Fəaliyyət"}
               </a>
               {" "}
-              <a href="#">
+              <a href="https://ombudsman.az/az/pages/165">
                 {"Sənədlər"}
               </a>
               {" "}
@@ -134,112 +132,112 @@ export default function NewsPage() {
         {" "}
         <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(320px, 1fr))", gap: "32px 24px" }}>
           <Link href="/xeber/" style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
-            <div style={{ aspectRatio: "16 / 10", borderRadius: "14px", background: "#E6ECF2", border: "1px dashed #A9B6C4", display: "flex", alignItems: "center", justifyContent: "center", color: "#5A6778", fontSize: "13px" }}>
-              {"[Foto]"}
+            <div style={{ aspectRatio: "16 / 10", borderRadius: "14px", background: "linear-gradient(135deg, #0B2545 0%, #1D4E89 100%)", display: "flex", alignItems: "center", justifyContent: "center" }}>
+              <img src={(process.env.NEXT_PUBLIC_BASE_PATH || "") + "/logo.png"} alt="" aria-hidden="true" style={{ width: "34%", maxWidth: "220px", opacity: "0.22" }} />
             </div>
             <span style={{ fontSize: "13px", fontWeight: "600", color: "#005A82" }}>
               {"04.12.2026 · Beynəlxalq əməkdaşlıq"}
             </span>
             <span style={{ fontSize: "18px", fontWeight: "700", lineHeight: "1.4" }}>
-              {"Ombudsman Albaniya Ombudsmanı ilə görüşüb"}
+              {"Azərbaycan və Albaniya Ombudsmanları əməkdaşlığın genişləndirilməsi məsələlərini müzakirə ediblər"}
             </span>
           </Link>
           {" "}
-          <Link href="/xeber/" style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
-            <div style={{ aspectRatio: "16 / 10", borderRadius: "14px", background: "#E6ECF2", border: "1px dashed #A9B6C4", display: "flex", alignItems: "center", justifyContent: "center", color: "#5A6778", fontSize: "13px" }}>
-              {"[Foto]"}
+          <a href="https://ombudsman.az/az/news/2627" style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
+            <div style={{ aspectRatio: "16 / 10", borderRadius: "14px", background: "linear-gradient(135deg, #0B2545 0%, #1D4E89 100%)", display: "flex", alignItems: "center", justifyContent: "center" }}>
+              <img src={(process.env.NEXT_PUBLIC_BASE_PATH || "") + "/logo.png"} alt="" aria-hidden="true" style={{ width: "34%", maxWidth: "220px", opacity: "0.22" }} />
             </div>
             <span style={{ fontSize: "13px", fontWeight: "600", color: "#005A82" }}>
-              {"04.12.2026 · Tədbirlər"}
+              {"04.12.2026 · Beynəlxalq əməkdaşlıq"}
             </span>
             <span style={{ fontSize: "18px", fontWeight: "700", lineHeight: "1.4" }}>
-              {"Şəki Reabilitasiya Mərkəzində Beynəlxalq Əlilliyi olan Şəxslər Günü ilə bağlı tədbir"}
+              {"Ombudsman Aparatında Beynəlxalq Dekolonizasiya Cəbhəsinin nümayəndə heyəti ilə görüş keçirilib"}
             </span>
-          </Link>
+          </a>
           {" "}
-          <Link href="/xeber/" style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
-            <div style={{ aspectRatio: "16 / 10", borderRadius: "14px", background: "#E6ECF2", border: "1px dashed #A9B6C4", display: "flex", alignItems: "center", justifyContent: "center", color: "#5A6778", fontSize: "13px" }}>
-              {"[Foto]"}
+          <a href="https://ombudsman.az/az/news/2626" style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
+            <div style={{ aspectRatio: "16 / 10", borderRadius: "14px", background: "linear-gradient(135deg, #0B2545 0%, #1D4E89 100%)", display: "flex", alignItems: "center", justifyContent: "center" }}>
+              <img src={(process.env.NEXT_PUBLIC_BASE_PATH || "") + "/logo.png"} alt="" aria-hidden="true" style={{ width: "34%", maxWidth: "220px", opacity: "0.22" }} />
             </div>
             <span style={{ fontSize: "13px", fontWeight: "600", color: "#005A82" }}>
-              {"04.12.2026 · Görüşlər"}
+              {"04.12.2026 · Əlilliyi olan şəxslər"}
             </span>
             <span style={{ fontSize: "18px", fontWeight: "700", lineHeight: "1.4" }}>
-              {"Beynəlxalq Dekolonizasiya Cəbhəsinin nümayəndə heyəti ilə görüş"}
+              {"Beynəlxalq Əlilliyi olan Şəxslər Günü ilə bağlı tədbir keçirilib"}
             </span>
-          </Link>
+          </a>
           {" "}
-          <Link href="/xeber/" style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
-            <div style={{ aspectRatio: "16 / 10", borderRadius: "14px", background: "#E6ECF2", border: "1px dashed #A9B6C4", display: "flex", alignItems: "center", justifyContent: "center", color: "#5A6778", fontSize: "13px" }}>
-              {"[Foto]"}
+          <a href="https://ombudsman.az/az/news/2625" style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
+            <div style={{ aspectRatio: "16 / 10", borderRadius: "14px", background: "linear-gradient(135deg, #0B2545 0%, #1D4E89 100%)", display: "flex", alignItems: "center", justifyContent: "center" }}>
+              <img src={(process.env.NEXT_PUBLIC_BASE_PATH || "") + "/logo.png"} alt="" aria-hidden="true" style={{ width: "34%", maxWidth: "220px", opacity: "0.22" }} />
             </div>
             <span style={{ fontSize: "13px", fontWeight: "600", color: "#005A82" }}>
               {"03.12.2026 · Milli Preventiv Mexanizm"}
             </span>
             <span style={{ fontSize: "18px", fontWeight: "700", lineHeight: "1.4" }}>
-              {"Penitensiar Xidmətin 7 saylı cəzaçəkmə müəssisəsinə baxış"}
+              {"Milli Preventiv Mexanizm fəaliyyəti çərçivəsində Penitensiar Xidmətin 7 saylı cəzaçəkmə müəssisəsinə başçəkmə keçirilib"}
             </span>
-          </Link>
+          </a>
           {" "}
-          <Link href="/xeber/" style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
-            <div style={{ aspectRatio: "16 / 10", borderRadius: "14px", background: "#E6ECF2", border: "1px dashed #A9B6C4", display: "flex", alignItems: "center", justifyContent: "center", color: "#5A6778", fontSize: "13px" }}>
-              {"[Foto]"}
+          <a href="https://ombudsman.az/az/news/2624" style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
+            <div style={{ aspectRatio: "16 / 10", borderRadius: "14px", background: "linear-gradient(135deg, #0B2545 0%, #1D4E89 100%)", display: "flex", alignItems: "center", justifyContent: "center" }}>
+              <img src={(process.env.NEXT_PUBLIC_BASE_PATH || "") + "/logo.png"} alt="" aria-hidden="true" style={{ width: "34%", maxWidth: "220px", opacity: "0.22" }} />
             </div>
             <span style={{ fontSize: "13px", fontWeight: "600", color: "#005A82" }}>
               {"02.12.2026 · Beynəlxalq əməkdaşlıq"}
             </span>
             <span style={{ fontSize: "18px", fontWeight: "700", lineHeight: "1.4" }}>
-              {"Honq-Konqda Asiya Ombudsman Assosiasiyasının 30 illik sammitində iştirak"}
+              {"Ombudsman Səbinə Əliyeva AOA-nın 30 illiyinə həsr olunmuş Beynəlxalq Sammitdə və İdarə Heyətinin 27-ci iclasında iştirak edib"}
             </span>
-          </Link>
+          </a>
           {" "}
-          <Link href="/xeber/" style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
-            <div style={{ aspectRatio: "16 / 10", borderRadius: "14px", background: "#E6ECF2", border: "1px dashed #A9B6C4", display: "flex", alignItems: "center", justifyContent: "center", color: "#5A6778", fontSize: "13px" }}>
-              {"[Foto]"}
+          <a href="https://ombudsman.az/az/news/2623" style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
+            <div style={{ aspectRatio: "16 / 10", borderRadius: "14px", background: "linear-gradient(135deg, #0B2545 0%, #1D4E89 100%)", display: "flex", alignItems: "center", justifyContent: "center" }}>
+              <img src={(process.env.NEXT_PUBLIC_BASE_PATH || "") + "/logo.png"} alt="" aria-hidden="true" style={{ width: "34%", maxWidth: "220px", opacity: "0.22" }} />
             </div>
             <span style={{ fontSize: "13px", fontWeight: "600", color: "#005A82" }}>
               {"01.12.2026 · Beynəlxalq əməkdaşlıq"}
             </span>
             <span style={{ fontSize: "18px", fontWeight: "700", lineHeight: "1.4" }}>
-              {"Honq-Konq ombudsmanları ilə Anlaşma Memorandumu imzalanıb"}
+              {"Azərbaycan və Honkonq ombudsmanları arasında Anlaşma Memorandumu imzalanıb"}
             </span>
-          </Link>
+          </a>
           {" "}
-          <Link href="/xeber/" style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
-            <div style={{ aspectRatio: "16 / 10", borderRadius: "14px", background: "#E6ECF2", border: "1px dashed #A9B6C4", display: "flex", alignItems: "center", justifyContent: "center", color: "#5A6778", fontSize: "13px" }}>
-              {"[Foto]"}
+          <a href="https://ombudsman.az/az/news/2622" style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
+            <div style={{ aspectRatio: "16 / 10", borderRadius: "14px", background: "linear-gradient(135deg, #0B2545 0%, #1D4E89 100%)", display: "flex", alignItems: "center", justifyContent: "center" }}>
+              <img src={(process.env.NEXT_PUBLIC_BASE_PATH || "") + "/logo.png"} alt="" aria-hidden="true" style={{ width: "34%", maxWidth: "220px", opacity: "0.22" }} />
             </div>
             <span style={{ fontSize: "13px", fontWeight: "600", color: "#005A82" }}>
-              {"04.11.2026 · Rəsmi"}
+              {"30.11.2026 · Hüquqi maarifləndirmə"}
             </span>
             <span style={{ fontSize: "18px", fontWeight: "700", lineHeight: "1.4" }}>
-              {"Səbinə Əliyeva Azərbaycan Respublikasının Ombudsmanı seçilib"}
+              {"Gəncədə 1 Dekabr - Ümumdünya QİÇS-lə Mübarizə Günü münasibətilə maarifləndirici tədbir keçirilib"}
             </span>
-          </Link>
+          </a>
           {" "}
-          <Link href="/xeber/" style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
-            <div style={{ aspectRatio: "16 / 10", borderRadius: "14px", background: "#E6ECF2", border: "1px dashed #A9B6C4", display: "flex", alignItems: "center", justifyContent: "center", color: "#5A6778", fontSize: "13px" }}>
-              {"[Foto]"}
+          <a href="https://ombudsman.az/az/news/2621" style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
+            <div style={{ aspectRatio: "16 / 10", borderRadius: "14px", background: "linear-gradient(135deg, #0B2545 0%, #1D4E89 100%)", display: "flex", alignItems: "center", justifyContent: "center" }}>
+              <img src={(process.env.NEXT_PUBLIC_BASE_PATH || "") + "/logo.png"} alt="" aria-hidden="true" style={{ width: "34%", maxWidth: "220px", opacity: "0.22" }} />
             </div>
             <span style={{ fontSize: "13px", fontWeight: "600", color: "#005A82" }}>
-              {"27.09.2026 · Tədbirlər"}
+              {"27.11.2026 · Milli Preventiv Mexanizm"}
             </span>
             <span style={{ fontSize: "18px", fontWeight: "700", lineHeight: "1.4" }}>
-              {"Zəfər parkına ziyarət"}
+              {"Ombudsmanın Milli Preventiv Mexanizm fəaliyyəti çərçivəsində regionlarda yerləşən psixiatriya müəssisələrinə başçəkmələr həyata keçirilib"}
             </span>
-          </Link>
+          </a>
           {" "}
-          <Link href="/xeber/" style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
-            <div style={{ aspectRatio: "16 / 10", borderRadius: "14px", background: "#E6ECF2", border: "1px dashed #A9B6C4", display: "flex", alignItems: "center", justifyContent: "center", color: "#5A6778", fontSize: "13px" }}>
-              {"[Foto]"}
+          <a href="https://ombudsman.az/az/news/2620" style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
+            <div style={{ aspectRatio: "16 / 10", borderRadius: "14px", background: "linear-gradient(135deg, #0B2545 0%, #1D4E89 100%)", display: "flex", alignItems: "center", justifyContent: "center" }}>
+              <img src={(process.env.NEXT_PUBLIC_BASE_PATH || "") + "/logo.png"} alt="" aria-hidden="true" style={{ width: "34%", maxWidth: "220px", opacity: "0.22" }} />
             </div>
             <span style={{ fontSize: "13px", fontWeight: "600", color: "#005A82" }}>
-              {"24.09.2026 · Vətəndaş qəbulu"}
+              {"26.11.2026 · Hüquqların müdafiəsi"}
             </span>
             <span style={{ fontSize: "18px", fontWeight: "700", lineHeight: "1.4" }}>
-              {"Lənkəranda vətəndaşların qəbulu keçirilib"}
+              {"Ombudsmanın təklifləri də nəzərə alınmaqla şəkərli diabet xəstəliyinə tutulmuş şəxslərin tibbi təminatı təkmilləşdirilib"}
             </span>
-          </Link>
+          </a>
         </div>
         {" "}
         <nav aria-label="Səhifələr" style={{ display: "flex", gap: "8px", justifyContent: "center", paddingTop: "16px" }}>
@@ -251,11 +249,11 @@ export default function NewsPage() {
             {"1"}
           </a>
           {" "}
-          <a href="#" style={{ width: "44px", height: "44px", borderRadius: "10px", border: "1px solid #D5DCE4", display: "flex", alignItems: "center", justifyContent: "center", fontWeight: "600" }}>
+          <a href="https://ombudsman.az/az/news?page=2" style={{ width: "44px", height: "44px", borderRadius: "10px", border: "1px solid #D5DCE4", display: "flex", alignItems: "center", justifyContent: "center", fontWeight: "600" }}>
             {"2"}
           </a>
           {" "}
-          <a href="#" style={{ width: "44px", height: "44px", borderRadius: "10px", border: "1px solid #D5DCE4", display: "flex", alignItems: "center", justifyContent: "center", fontWeight: "600" }}>
+          <a href="https://ombudsman.az/az/news?page=3" style={{ width: "44px", height: "44px", borderRadius: "10px", border: "1px solid #D5DCE4", display: "flex", alignItems: "center", justifyContent: "center", fontWeight: "600" }}>
             {"3"}
           </a>
           {" "}
@@ -268,7 +266,7 @@ export default function NewsPage() {
       <footer style={{ background: "#0B2545", color: "#C9D6E5" }}>
         <div style={{ maxWidth: "1240px", margin: "0 auto", padding: "40px 24px", display: "flex", flexWrap: "wrap", gap: "16px 40px", justifyContent: "space-between", fontSize: "14px" }}>
           <span>
-            {"AZ 1000, Bakı, Üzeyir Hacıbəyov küç. 80, Hökumət evi"}
+            {"AZ 1000, Bakı, Üzeyir Hacıbəyli küç. 80, Hökumət evi"}
           </span>
           {" "}
           <span>
@@ -280,7 +278,7 @@ export default function NewsPage() {
           </span>
           {" "}
           <span>
-            {"© 2026 Ombudsman Aparatı"}
+            {"© 2002–2026 Ombudsman. Bütün hüquqlar qorunur."}
           </span>
         </div>
       </footer>

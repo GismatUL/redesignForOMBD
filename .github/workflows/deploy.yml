@@ -22,6 +22,10 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
+      - name: Fetch the official Ombudsman logo
+        run: |
+          curl -fsSL --retry 3 https://ombudsman.az/assets/images/logo.png -o public/logo.png
+          (convert public/logo.png -resize 320x public/logo.png && echo resized) || echo "kept original size"
       - run: npm install
       - run: npm run build
         env:

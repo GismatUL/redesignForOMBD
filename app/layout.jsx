@@ -3,6 +3,7 @@ import "./globals.css";
 export const metadata = {
   title: "Azərbaycan Respublikasının İnsan Hüquqları üzrə Müvəkkili (Ombudsman)",
   description: "Ombudsman.az — yenilənmiş saytın dizayn prototipi",
+  icons: { icon: (process.env.NEXT_PUBLIC_BASE_PATH || "") + "/logo.png" },
 };
 
 export const viewport = { width: "device-width", initialScale: 1 };

@@ -9,9 +9,7 @@ export default function MobileMenu({ onClose }) {
       <div style={{ boxSizing: "border-box", display: "flex", flexDirection: "column", fontFamily: "Inter, system-ui, sans-serif", color: "#FFFFFF", background: "#0B2545", minHeight: "100%" }}>
         <header style={{ display: "flex", alignItems: "center", justifyContent: "space-between", padding: "12px 16px", borderBottom: "1px solid #284466" }}>
           <span style={{ display: "flex", gap: "10px", alignItems: "center" }}>
-            <span style={{ width: "40px", height: "40px", borderRadius: "50%", border: "2px dashed #6F86A3", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "8px", fontWeight: "600", color: "#C9D6E5" }}>
-              {"LOQO"}
-            </span>
+            <img src={(process.env.NEXT_PUBLIC_BASE_PATH || "") + "/logo.png"} alt="Ombudsman loqosu" style={{ width: "49px", height: "40px", objectFit: "contain", flexShrink: "0" }} />
             <span style={{ fontSize: "15px", fontWeight: "800" }}>
               {"Ombudsman"}
             </span>
@@ -76,7 +74,7 @@ export default function MobileMenu({ onClose }) {
             {"Müraciət et"}
           </Link>
           {" "}
-          <a href="#" style={{ border: "1px solid #4C6787", fontWeight: "600", fontSize: "16px", padding: "15px", borderRadius: "10px", textAlign: "center" }}>
+          <a href="tel:916" style={{ border: "1px solid #4C6787", fontWeight: "600", fontSize: "16px", padding: "15px", borderRadius: "10px", textAlign: "center" }}>
             {"Zəng et: 916"}
           </a>
           {" "}

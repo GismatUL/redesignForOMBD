@@ -91,6 +91,9 @@ def attrs_jsx(node):
         if k == "style":
             out.append(f"style={style_obj(v or '')}")
             continue
+        if v == "__LOGO__":
+            out.append('src={(process.env.NEXT_PUBLIC_BASE_PATH || "") + "/logo.png"}')
+            continue
         if k == "href" and v in ROUTES:
             v = ROUTES[v]
         name = ATTR_MAP.get(k, k)
