@@ -290,3 +290,18 @@ h1 { font-family: Merriweather, Georgia, serif !important; font-weight: 700 !imp
   .mb-item h3 { font-size: 16.5px; }
   .mb-item p { font-size: 14.5px; }
 }
+
+/* ---- exact ombudsman.az items: tiles/cards without invented descriptions */
+.tile-go { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 700; letter-spacing: 0.04em; color: rgba(255, 255, 255, 0.9); text-transform: uppercase; transition: gap 0.2s; }
+.tile:hover .tile-go, .tile-go:hover { gap: 10px; color: #FFFFFF; }
+.tile--mandate { justify-content: flex-start; padding-top: 26px; min-height: 230px; }
+.tile--mandate:hover { transform: none; }
+.tile-title--link { color: #FFFFFF !important; }
+.tile-title--link:hover { text-decoration: underline; text-underline-offset: 4px; }
+.tile-links { margin: 6px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 2px; }
+.tile-links a { display: inline-flex; align-items: center; gap: 8px; padding: 3px 0; font-size: 14px; color: rgba(255, 255, 255, 0.9) !important; }
+.tile-links a::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: rgba(255, 255, 255, 0.55); flex-shrink: 0; }
+.tile-links a:hover { color: #FFFFFF !important; text-decoration: underline; text-underline-offset: 3px; }
+.card { justify-content: space-between; min-height: 150px; padding-bottom: 22px; }
+.card-title { font-size: 17px; line-height: 1.4; }
+.card-go { position: static; display: inline-flex; align-items: center; gap: 6px; font-size: 14px; font-weight: 700; margin-top: 14px; }
