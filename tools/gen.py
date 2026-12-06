@@ -39,6 +39,10 @@ def page_file(name, body, rel="../"):
         imports.append(f'import MobileHeader from "{rel}components/MobileHeader";')
     if "<MobileHome" in body:
         imports.append(f'import MobileHome from "{rel}components/MobileHome";')
+    if "<SiteHeader" in body:
+        imports.append(f'import SiteHeader from "{rel}components/SiteHeader";')
+    if "<SiteFooter" in body:
+        imports.append(f'import SiteFooter from "{rel}components/SiteFooter";')
     if "<HeroSlider" in body:
         imports.append(f'import HeroSlider from "{rel}components/HeroSlider";')
     if "<NewsTicker" in body:
@@ -52,10 +56,42 @@ def indent(s, n):
     return "\n".join(("  " * n + l) if l.strip() else l for l in s.split("\n"))
 
 
-def desktop_page(fname, comp, route_dir, mobile_comp=None, title=None, transform=None):
+def site_chrome(root, active, mobile_header):
+    """Swap the design's top bar, header and footer for the shared tourism-style ones."""
+    kids = elements(root)
+    footers = [k for k in kids if k.tag == "footer"]
+    header = next(k for k in kids if k.tag == "header")
+    i = kids.index(header)
+    topbar = kids[i - 1] if i > 0 else None
+    footer = footers[-1] if footers else None
+    dwrap = Node("div", [("class", "d-only")], root)
+    dwrap.children = [Node("SiteHeader", [("active", active)] if active else [], dwrap)]
+    new = []
+    if mobile_header:
+        mwrap = Node("div", [("class", "m-only")], root)
+        mwrap.children = [Node("MobileHeader", [], mwrap)]
+        new.append(mwrap)
+    for c in root.children:
+        if c is header:
+            new.append(dwrap)
+        elif c is topbar:
+            continue
+        elif c is footer:
+            new.append(Node("SiteFooter", [], root))
+        else:
+            new.append(c)
+    if footer is None:
+        new.append(Node("SiteFooter", [], root))
+    root.children = new
+    # page background follows the theme
+    root.attrs = [(k, v.replace("background: #FFFFFF", "background: #F8FAFC") if k == "style" else v) for k, v in root.attrs]
+
+
+def desktop_page(fname, comp, route_dir, mobile_comp=None, title=None, transform=None, active=None):
     root = parse(f"{D}/{fname}")
     if transform:
         transform(root)
+    site_chrome(root, active, mobile_header=not mobile_comp)
     if mobile_comp:
         # full swap: desktop version on wide screens, dedicated mobile design below 768px
         body = (
@@ -69,15 +105,6 @@ def desktop_page(fname, comp, route_dir, mobile_comp=None, title=None, transform
             "    </>"
         )
     else:
-        # keep desktop content; swap the top bar + header for the mobile header
-        kids = elements(root)
-        topbar, header = kids[0], kids[1]
-        mwrap = Node("div", [("class", "m-only")], root)
-        mwrap.children = [Node("MobileHeader", [], mwrap)]
-        new_children = [mwrap]
-        for c in root.children:
-            new_children.append(wrap(c, "d-only") if (c is topbar or c is header) else c)
-        root.children = new_children
         body = indent(emit(root), 2)
     path = f"{OUT}/{route_dir}" if route_dir else OUT
     os.makedirs(path, exist_ok=True)
@@ -137,7 +164,6 @@ def mobile_home_slider(root):
     insert_after(root, hero, Node("NewsTicker", [], root))
 
 # --- mobile pieces ---------------------------------------------------------
-mobile_component("MobilAna.html", "MobileHome", transform=mobile_home_slider)
 mobile_component("MobilMuraciet.html", "MobileApply", fill_screen=True)
 
 # Mobile header = the header of the mobile home design
@@ -182,10 +208,10 @@ open(f"{OUT}/components/MobileMenu.jsx", "w").write(
 )
 
 # --- desktop pages ---------------------------------------------------------
-desktop_page("Main.html", "HomePage", "", mobile_comp="MobileHome", transform=home_slider)
+# home page (app/page.jsx) is hand-built in the tourism.gov.az layout
 desktop_page("Muraciet.html", "ApplyPage", "muraciet", mobile_comp="MobileApply", title="Onlayn müraciət — Ombudsman")
-desktop_page("Haqqinda.html", "AboutPage", "haqqinda", title="Ombudsman haqqında")
-desktop_page("Xeberler.html", "NewsPage", "xeberler", title="Xəbərlər — Ombudsman")
-desktop_page("Xeber.html", "ArticlePage", "xeber", title="Xəbər — Ombudsman")
-desktop_page("Elaqe.html", "ContactPage", "elaqe", title="Əlaqə — Ombudsman")
+desktop_page("Haqqinda.html", "AboutPage", "haqqinda", title="Ombudsman haqqında", active="haqqinda")
+desktop_page("Xeberler.html", "NewsPage", "xeberler", title="Xəbərlər — Ombudsman", active="xeberler")
+desktop_page("Xeber.html", "ArticlePage", "xeber", title="Xəbər — Ombudsman", active="xeberler")
+desktop_page("Elaqe.html", "ContactPage", "elaqe", title="Əlaqə — Ombudsman", active="elaqe")
 print("ok")

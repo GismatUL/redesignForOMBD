@@ -1,0 +1,56 @@
+// Shared navigation, news and contact data for the restyled site.
+export const OA = "https://ombudsman.az/az";
+const N = OA + "/news/";
+
+export const nav = [
+  { label: "Ana səhifə", href: "/" },
+  {
+    label: "Ombudsman", href: "/haqqinda/", key: "haqqinda",
+    items: [
+      { label: "Bioqrafiya", href: "/haqqinda/" },
+      { label: "Müvəkkilin mandatı", href: OA + "/pages/41" },
+      { label: "Fəaliyyətin hüquqi əsasları", href: OA + "/pages/5" },
+      { label: "Müvəkkilin aparatı", href: OA + "/staff" },
+      { label: "Təsisatın yaranma tarixi", href: OA + "/pages/1" },
+    ],
+  },
+  {
+    label: "Fəaliyyət", href: OA + "/pages/41",
+    items: [
+      { label: "Uşaq hüquqlarının müdafiəsi", href: OA + "/pages/18" },
+      { label: "Qadın hüquqları və gender bərabərliyi", href: OA + "/pages/17" },
+      { label: "Əlilliyi olan şəxslərin hüquqları", href: OA + "/pages/20" },
+      { label: "Hərbi qulluqçuların hüquqları", href: OA + "/pages/16" },
+      { label: "Milli Preventiv Mexanizm", href: OA + "/category/news/9" },
+      { label: "Müstəqil Monitorinq Mexanizmi", href: OA + "/pages/167" },
+      { label: "İnformasiya əldə etmək hüququ", href: OA + "/pages/13" },
+    ],
+  },
+  {
+    label: "Media", href: "/xeberler/", key: "xeberler",
+    items: [
+      { label: "Xəbərlər", href: "/xeberler/" },
+      { label: "Hesabatlar", href: OA + "/pages/165" },
+      { label: "Sənədlər", href: OA + "/pages/170" },
+    ],
+  },
+  {
+    label: "Əlaqə", href: "/elaqe/", key: "elaqe",
+    items: [
+      { label: "Əlaqə məlumatları", href: "/elaqe/" },
+      { label: "Regional mərkəzlər", href: "/elaqe/" },
+      { label: "Onlayn müraciət", href: "/muraciet/" },
+    ],
+  },
+];
+
+export const news = [
+  { title: "Azərbaycan və Albaniya Ombudsmanları əməkdaşlığın genişləndirilməsi məsələlərini müzakirə ediblər", date: "04.12.2026", tag: "Beynəlxalq əməkdaşlıq", href: "/xeber/" },
+  { title: "Ombudsman Aparatında Beynəlxalq Dekolonizasiya Cəbhəsinin nümayəndə heyəti ilə görüş keçirilib", date: "04.12.2026", tag: "Görüşlər", href: N + 2627 },
+  { title: "Beynəlxalq Əlilliyi olan Şəxslər Günü ilə bağlı tədbir keçirilib", date: "04.12.2026", tag: "Tədbirlər", href: N + 2626 },
+  { title: "Milli Preventiv Mexanizm fəaliyyəti çərçivəsində Penitensiar Xidmətin 7 saylı cəzaçəkmə müəssisəsinə başçəkmə keçirilib", date: "03.12.2026", tag: "MPM", href: N + 2625 },
+  { title: "Ombudsman Səbinə Əliyeva AOA-nın 30 illiyinə həsr olunmuş Beynəlxalq Sammitdə və İdarə Heyətinin 27-ci iclasında iştirak edib", date: "02.12.2026", tag: "Beynəlxalq əməkdaşlıq", href: N + 2624 },
+  { title: "Azərbaycan və Honkonq ombudsmanları arasında Anlaşma Memorandumu imzalanıb", date: "01.12.2026", tag: "Beynəlxalq əməkdaşlıq", href: N + 2623 },
+  { title: "Gəncədə 1 Dekabr - Ümumdünya QİÇS-lə Mübarizə Günü münasibətilə maarifləndirici tədbir keçirilib", date: "30.11.2026", tag: "Maarifləndirmə", href: N + 2622 },
+  { title: "Ombudsmanın Milli Preventiv Mexanizm fəaliyyəti çərçivəsində regionlarda yerləşən psixiatriya müəssisələrinə başçəkmələr həyata keçirilib", date: "27.11.2026", tag: "MPM", href: N + 2621 },
+];

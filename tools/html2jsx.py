@@ -9,7 +9,26 @@ import re
 import sys
 from html.parser import HTMLParser
 
-ACCENT = "#0072A3"
+ACCENT = "#6D80AC"
+
+# tourism.gov.az-inspired palette: navy/cyan design colours -> slate periwinkle
+PALETTE = {
+    "#0B2545": "#4B5D8A", "#0072A3": "#6D80AC", "#005A82": "#5A6E9E", "#7FD3EA": "#D3DCF0",
+    "#0E1B2C": "#2F3A4F", "#4A5565": "#6B6B6B", "#5A6778": "#7A7F8C", "#2F3B4A": "#4A5163",
+    "#284466": "#6578A3", "#4C6787": "#8291B8", "#6F86A3": "#9AA8CC", "#C9D6E5": "#E3E8F4",
+    "#DCE6F2": "#E3E8F4", "#E1EEF5": "#E8ECF6", "#F3F6F9": "#F4F6FB", "#E3E8EE": "#E6EAF2",
+    "#D5DCE4": "#DCE1EC", "#C5CFDA": "#D2D9E8", "#E6ECF2": "#EDF0F7", "#A9B6C4": "#B6C0D9",
+    "#1D4E89": "#8C9DC6", "#F8FAFC": "#F8FAFC",
+}
+FONT_OLD = "Inter, system-ui, sans-serif"
+FONT_NEW = "'Nunito Sans', 'Segoe UI', system-ui, sans-serif"
+
+
+def recolor(v):
+    if not v:
+        return v
+    v = v.replace("{{accent}}", ACCENT).replace(FONT_OLD, FONT_NEW)
+    return re.sub(r"#[0-9A-Fa-f]{6}", lambda m: PALETTE.get(m.group(0).upper(), m.group(0)), v)
 VOID = {"input", "br", "img", "hr", "meta", "link", "source"}
 NO_WS_PARENTS = {"svg", "ul", "ol", "select", "table", "tbody", "thead", "tr", "g"}
 
@@ -75,7 +94,7 @@ def camel(prop):
 
 
 def style_obj(s):
-    s = s.replace("{{accent}}", ACCENT)
+    s = recolor(s)
     items = []
     for decl in s.split(";"):
         if ":" not in decl:
@@ -109,7 +128,7 @@ def attrs_jsx(node):
         if k == "rows":
             out.append(f"rows={{{int(v)}}}")
             continue
-        out.append(f"{name}={json.dumps((v or '').replace('{{accent}}', ACCENT), ensure_ascii=False)}")
+        out.append(f"{name}={json.dumps(recolor(v or ''), ensure_ascii=False)}")
     return (" " + " ".join(out)) if out else ""
 
 
