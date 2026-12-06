@@ -91,3 +91,25 @@ export const usefulLinks = [
   { name: "Xocalıya ədalət", href: "https://justiceforkhojaly.org/az/index" },
   { name: "COP29", href: "https://cop29.az/az/home" },
 ];
+
+// "main-block" of the ombudsman.az home page: news feed + sidebar (same items, same order)
+export const mainNews = [
+  { href: "/xeber/", date: "04.12.2026", title: "Azərbaycan və Albaniya Ombudsmanları əməkdaşlığın genişləndirilməsi məsələlərini müzakirə ediblər", lead: "Asiya Ombudsmanlar Assosiasiyasının 30 illik yubileyinə həsr olunmuş Beynəlxalq Sammit çərçivəsində Azərbaycan Respublikasının İnsan Hüquqları üzrə Müvəkkili (Ombudsman) Səbinə Əliyeva ilə Albaniya Respublikasının Ombudsmanı, Aralıq dənizi Ombudsmanları Assosiasiyasının prezidenti Endrit Shabani arasında görüş keçirilib." },
+  { href: N + 2627, date: "04.12.2026", title: "Ombudsman Aparatında Beynəlxalq Dekolonizasiya Cəbhəsinin nümayəndə heyəti ilə görüş keçirilib", lead: "Azərbaycan Respublikasının İnsan Hüquqları üzrə Müvəkkilinin (Ombudsmanın) Aparatında Beynəlxalq Dekolonizasiya Cəbhəsinin nümayəndə heyəti ilə görüş keçirilib." },
+  { href: N + 2626, date: "04.12.2026", title: "Beynəlxalq Əlilliyi olan Şəxslər Günü ilə bağlı tədbir keçirilib", lead: "Azərbaycan Respublikasının İnsan Hüquqları Üzrə Müvəkkilinin (Ombudsmanın) Şimal-Qərb Regional Mərkəzi tərəfindən Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Sosial Xidmətlər Agentliyinin Şəki Reabilitasiya Mərkəzində 3 Dekabr – Beynəlxalq Əlilliyi olan Şəxslər Günü ilə əlaqədar tədbir keçirilib." },
+  { href: N + 2625, date: "03.12.2026", title: "Milli Preventiv Mexanizm fəaliyyəti çərçivəsində Penitensiar Xidmətin 7 saylı cəzaçəkmə müəssisəsinə başçəkmə keçirilib", lead: "Azərbaycan Respublikasının İnsan Hüquqları üzrə Müvəkkilinin (Ombudsmanın) Milli Preventiv Mexanizm fəaliyyəti çərçivəsində Milli Preventiv Qrupun (MPQ) üzvləri tərəfindən Ədliyyə Nazirliyinin Penitensiar Xidmətinin 7 saylı Cəzaçəkmə Müəssisəsinə başçəkmə həyata keçirilib." },
+  { href: N + 2624, date: "02.12.2026", title: "Ombudsman Səbinə Əliyeva AOA-nın 30 illiyinə həsr olunmuş Beynəlxalq Sammitdə və İdarə Heyətinin 27-ci iclasında iştirak edib", lead: "Azərbaycan Respublikasının İnsan Hüquqları üzrə Müvəkkili (Ombudsman), Asiya Ombudsmanlar Assosiasiyasının (AOA) vitse-prezidenti Səbinə Əliyeva Çin Xalq Respublikasının Honkonq xüsusi inzibati ərazisində Assosiasiyanın yaradılmasının 30 illiyinə həsr olunmuş Beynəlxalq Sammitdə iştirak edib." },
+  { href: N + 2623, date: "01.12.2026", title: "Azərbaycan və Honkonq ombudsmanları arasında Anlaşma Memorandumu imzalanıb", lead: "Azərbaycan Respublikasının İnsan Hüquqları üzrə Müvəkkili (Ombudsman), Asiya Ombudsmanlar Assosiasiyasının (AOA) vitse-prezidenti Səbinə Əliyeva AOA-nın 30-cu ildönümünə həsr edilmiş beynəlxalq sammitdə və təşkilatın İdarə Heyətinin 27-ci toplantısında iştirak etmək məqsədilə Çin Xalq Respublikasının Honkonq xüsusi inzibati ərazisində səfərdədir." },
+];
+
+// clickable areas of the regional map (ombudsman.az <map id="workmap">, coords on a 284px image → %)
+const px = (x1, y1, x2, y2) => ({ left: (x1 / 284) * 100, top: (y1 / 284) * 100, width: ((x2 - x1) / 284) * 100, height: ((y2 - y1) / 284) * 100 });
+export const mapAreas = [
+  { name: "Şəki", region: "sheki", ...px(86, 25, 126, 41) },
+  { name: "Quba", region: "guba", ...px(167, 49, 211, 64) },
+  { name: "Bakı", region: "baku", ...px(210, 92, 260, 112) },
+  { name: "Masallı", region: "masalli", ...px(175, 145, 230, 162) },
+  { name: "Qarabağ", region: "karabakh", ...px(103, 122, 170, 140) },
+  { name: "Gəncə", region: "ganja", ...px(57, 83, 111, 98) },
+  { name: "Naxçıvan", region: "nakhchivan", ...px(41, 160, 109, 176) },
+];

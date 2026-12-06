@@ -6,7 +6,8 @@ import NewsRail from "./components/NewsRail";
 import SectionTitle from "./components/SectionTitle";
 import Ornament from "./components/Ornament";
 import SmartLink from "./components/SmartLink";
-import { OA, banners } from "./data/site";
+import { OA } from "./data/site";
+import MainBlock from "./components/MainBlock";
 import { Monitor, File, Info, Headset, Arrow } from "./components/Icons";
 
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH || "";
@@ -56,17 +57,7 @@ export default function HomePage() {
           <NewsRail />
         </section>
 
-        <section className="wrap sec sec--tight">
-          <SectionTitle>Fəaliyyət istiqamətləri</SectionTitle>
-          <div className="banners">
-            {banners.map((b) => (
-              <a key={b.img} href={b.href} className="banner">
-                <span className="banner-img"><img src={BASE + b.img} alt={b.title} loading="lazy" /></span>
-                <span className="banner-title">{b.title}</span>
-              </a>
-            ))}
-          </div>
-        </section>
+        <MainBlock />
 
         <section className="wrap sec">
           <SectionTitle>Müraciət yolları</SectionTitle>
@@ -116,7 +107,6 @@ export default function HomePage() {
             <div>
               <SectionTitle>Regional mərkəzlər</SectionTitle>
               <p className="lead">Paytaxta gəlmədən, yaşadığınız bölgədəki mərkəzdə qəbula yazıla bilərsiniz.</p>
-              <a href={OA + "/elaqe"} className="map"><img src={BASE + "/banners/regions-map.jpg"} alt="Müvəkkilin aparatı və regional mərkəzlərinin xəritəsi: Bakı, Gəncə, Şəki, Quba, Masallı, Qarabağ, Naxçıvan" loading="lazy" /></a>
               <div className="regions">
                 {regions.map(([c, d, q]) => (
                   <a key={c} href={`${OA}/elaqe${q}`} className="region"><strong>{c}</strong><span>{d}</span></a>
