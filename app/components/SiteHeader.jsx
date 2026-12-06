@@ -4,6 +4,7 @@ import SmartLink from "./SmartLink";
 import { nav } from "../data/site";
 import { Chevron, Search, Phone, Eye, Lock, Globe } from "./Icons";
 import Ornament from "./Ornament";
+import Social from "./Social";
 
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH || "";
 
@@ -42,6 +43,7 @@ export default function SiteHeader({ active }) {
 
       <div className="sh-util">
         <div className="sh-wrap sh-util-row">
+          <Social className="soc soc--util" size={16} />
           <a href="tel:916" className="sh-hot"><Phone width={16} height={16} /> Qaynar xətt <strong>916</strong></a>
           <span className="sh-sep" />
           <a href="#" className="sh-lang is-on">AZ</a>

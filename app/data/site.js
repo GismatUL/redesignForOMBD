@@ -54,3 +54,40 @@ export const news = [
   { title: "Gəncədə 1 Dekabr - Ümumdünya QİÇS-lə Mübarizə Günü münasibətilə maarifləndirici tədbir keçirilib", date: "30.11.2026", tag: "Maarifləndirmə", href: N + 2622 },
   { title: "Ombudsmanın Milli Preventiv Mexanizm fəaliyyəti çərçivəsində regionlarda yerləşən psixiatriya müəssisələrinə başçəkmələr həyata keçirilib", date: "27.11.2026", tag: "MPM", href: N + 2621 },
 ];
+
+export const social = [
+  { name: "Facebook", href: "https://www.facebook.com/ombudsmanazerbaijan" },
+  { name: "Instagram", href: "https://www.instagram.com/ombudsman_azerbaijan/" },
+  { name: "X", href: "https://twitter.com/ombudsman_az" },
+  { name: "YouTube", href: "https://www.youtube.com/@ombudsmanazerbaijan" },
+  { name: "Telegram", href: "https://t.me/ombudsmanazerbaijan" },
+  { name: "WhatsApp", href: "https://whatsapp.com/channel/0029VaDWT7H3wtb9lrLPwy0m" },
+];
+
+// Official campaign banners (downloaded from ombudsman.az at build time by scripts/fetch-assets.mjs)
+export const banners = [
+  { img: "/banners/war-crimes.jpg", title: "Müharibə və postmüharibə dövründə törədilmiş hüquq pozuntularının araşdırılması", href: OA + "/pages/114" },
+  { img: "/banners/action-program.jpg", title: "İnsan hüquqlarının müdafiəsi sahəsində Milli fəaliyyət proqramı", href: OA + "/pages/115" },
+  { img: "/banners/children.jpg", title: "Uşaq hüquqlarının müdafiəsi sahəsində fəaliyyət", href: OA + "/pages/174" },
+  { img: "/banners/call-center.jpg", title: "Çağrı mərkəzi — 916", href: OA + "/pages/113" },
+];
+
+export const partners = [
+  { name: "OHCHR", full: "BMT-nin İnsan Hüquqları üzrə Ali Komissarlığı", href: "https://www.ohchr.org/en/ohchr_homepage" },
+  { name: "GANHRI", full: "Milli İnsan Hüquqları Təsisatlarının Qlobal Alyansı", href: "https://ganhri.org/" },
+  { name: "ENNHRI", full: "Milli İnsan Hüquqları Təsisatlarının Avropa Şəbəkəsi", href: "https://ennhri.org/" },
+  { name: "IOI", full: "Beynəlxalq Ombudsman İnstitutu", href: "https://www.theioi.org/" },
+  { name: "AOA", full: "Asiya Ombudsmanlar Assosiasiyası", href: "http://203.99.61.173/demos/wordpress/" },
+  { name: "İƏT OA", full: "İƏT Ombudsmanlar Assosiasiyası", href: "http://www.oicoa.org/" },
+];
+
+export const usefulLinks = [
+  { name: "Azərbaycan Respublikasının Prezidenti", href: "https://president.az/" },
+  { name: "Heydər Əliyev Fondu", href: "https://heydar-aliyev-foundation.org/az" },
+  { name: "Azərbaycanın Birinci vitse-prezidenti", href: "https://mehriban-aliyeva.az/" },
+  { name: "Milli Məclis", href: "https://www.meclis.gov.az/index.php?lang=az" },
+  { name: "Azərbaycan haqqında", href: "https://azerbaijan.az/" },
+  { name: "Virtual Qarabağ", href: "https://www.virtualkarabakh.az/" },
+  { name: "Xocalıya ədalət", href: "https://justiceforkhojaly.org/az/index" },
+  { name: "COP29", href: "https://cop29.az/az/home" },
+];
