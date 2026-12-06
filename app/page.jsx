@@ -1,5 +1,7 @@
 import Link from "next/link";
 import MobileHome from "./components/MobileHome";
+import HeroSlider from "./components/HeroSlider";
+import NewsTicker from "./components/NewsTicker";
 
 export default function HomePage() {
   return (
@@ -104,32 +106,7 @@ export default function HomePage() {
           {" "}
           <section style={{ background: "#0B2545", color: "#FFFFFF" }}>
             <div style={{ maxWidth: "1240px", margin: "0 auto", padding: "72px 24px 80px", display: "flex", flexWrap: "wrap", gap: "48px", alignItems: "stretch" }}>
-              <div style={{ flex: "999 1 520px", minWidth: "0", display: "flex", flexDirection: "column", gap: "24px", justifyContent: "center" }}>
-                <span style={{ fontSize: "13px", fontWeight: "600", letterSpacing: "0.12em", textTransform: "uppercase", color: "#7FD3EA" }}>
-                  {"İnsan hüquqlarının müdafiəsi"}
-                </span>
-                {" "}
-                <h1 style={{ margin: "0", fontSize: "56px", lineHeight: "1.08", fontWeight: "800", letterSpacing: "-0.02em" }}>
-                  {"Hüququnuz pozulubsa, susmayın — bizə müraciət edin."}
-                </h1>
-                {" "}
-                <p style={{ margin: "0", fontSize: "19px", lineHeight: "1.6", color: "#C9D6E5", maxWidth: "600px" }}>
-                  {"Ombudsman dövlət və bələdiyyə orqanları, vəzifəli şəxslər tərəfindən insan hüquqlarının pozulması ilə bağlı şikayətlərə baxır və pozulmuş hüquqların bərpasına kömək edir."}
-                </p>
-                {" "}
-                <div style={{ display: "flex", flexWrap: "wrap", gap: "12px", paddingTop: "8px" }}>
-                  <Link href="/muraciet/" style={{ background: "#0072A3", color: "#FFFFFF", fontWeight: "600", fontSize: "16px", padding: "15px 26px", borderRadius: "10px", display: "flex", gap: "10px", alignItems: "center" }}>
-                    {"Onlayn müraciət et"}
-                    <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                      <path d="M5 12h14M13 6l6 6-6 6" />
-                    </svg>
-                  </Link>
-                  {" "}
-                  <a href="#" style={{ color: "#FFFFFF", border: "1px solid #4C6787", fontWeight: "600", fontSize: "16px", padding: "15px 26px", borderRadius: "10px" }}>
-                    {"Hüquqlarınızı öyrənin"}
-                  </a>
-                </div>
-              </div>
+              <HeroSlider />
               {" "}
               <div style={{ flex: "1 1 360px", minWidth: "0", background: "#FFFFFF", color: "#0E1B2C", borderRadius: "18px", padding: "28px", display: "flex", flexDirection: "column", gap: "6px" }}>
                 <h2 style={{ margin: "0 0 10px", fontSize: "18px", fontWeight: "700" }}>
@@ -209,6 +186,7 @@ export default function HomePage() {
               </div>
             </div>
           </section>
+          <NewsTicker />
           {" "}
           <section style={{ background: "#F3F6F9" }}>
             <div style={{ maxWidth: "1240px", margin: "0 auto", padding: "64px 24px", display: "flex", flexDirection: "column", gap: "28px" }}>

@@ -39,6 +39,10 @@ def page_file(name, body, rel="../"):
         imports.append(f'import MobileHeader from "{rel}components/MobileHeader";')
     if "<MobileHome" in body:
         imports.append(f'import MobileHome from "{rel}components/MobileHome";')
+    if "<HeroSlider" in body:
+        imports.append(f'import HeroSlider from "{rel}components/HeroSlider";')
+    if "<NewsTicker" in body:
+        imports.append(f'import NewsTicker from "{rel}components/NewsTicker";')
     if "<MobileApply" in body:
         imports.append(f'import MobileApply from "{rel}components/MobileApply";')
     return "\n".join(imports) + f"\n\nexport default function {name}() {{\n  return (\n{body}\n  );\n}}\n"
@@ -48,8 +52,10 @@ def indent(s, n):
     return "\n".join(("  " * n + l) if l.strip() else l for l in s.split("\n"))
 
 
-def desktop_page(fname, comp, route_dir, mobile_comp=None, title=None):
+def desktop_page(fname, comp, route_dir, mobile_comp=None, title=None, transform=None):
     root = parse(f"{D}/{fname}")
+    if transform:
+        transform(root)
     if mobile_comp:
         # full swap: desktop version on wide screens, dedicated mobile design below 768px
         body = (
@@ -81,13 +87,19 @@ def desktop_page(fname, comp, route_dir, mobile_comp=None, title=None):
     open(f"{path}/page.jsx", "w").write(src)
 
 
-def mobile_component(fname, comp, fill_screen=False, menu=False):
+def mobile_component(fname, comp, fill_screen=False, menu=False, transform=None):
     root = parse(f"{D}/{fname}")
+    if transform:
+        transform(root)
     strip_style(root, {"width", "height", "overflow"}, "min-height: 100vh" if fill_screen else "")
     jsx = emit(root, 2)
     head = ['import Link from "next/link";']
     if "<MenuButton" in jsx:
         head.append('import MenuButton from "./MenuButton";')
+    if "<HeroSlider" in jsx:
+        head.append('import HeroSlider from "./HeroSlider";')
+    if "<NewsTicker" in jsx:
+        head.append('import NewsTicker from "./NewsTicker";')
     src = "\n".join(head) + f"\n\nexport default function {comp}() {{\n  return (\n{jsx}\n  );\n}}\n"
     open(f"{OUT}/components/{comp}.jsx", "w").write(src)
     return root
@@ -95,8 +107,37 @@ def mobile_component(fname, comp, fill_screen=False, menu=False):
 
 os.makedirs(f"{OUT}/components", exist_ok=True)
 
+
+def first(n, tag):
+    return next(c for c in elements(n) if c.tag == tag)
+
+
+def insert_after(parent, node, new):
+    i = parent.children.index(node)
+    new.parent = parent
+    parent.children.insert(i + 1, new)
+
+
+def home_slider(root):
+    """ombudsman.az-style slider replaces the hero text column; news ticker under the hero."""
+    hero = first(root, "section")
+    inner = elements(hero)[0]
+    left = elements(inner)[0]
+    slider = Node("HeroSlider", [], inner)
+    inner.children[inner.children.index(left)] = slider
+    insert_after(root, hero, Node("NewsTicker", [], root))
+
+
+def mobile_home_slider(root):
+    hero = first(root, "section")
+    kids = elements(hero)
+    for k in kids[:3]:  # eyebrow, heading, intro
+        hero.children.remove(k)
+    hero.children.insert(0, Node("HeroSlider", [("compact", "__TRUE__")], hero))
+    insert_after(root, hero, Node("NewsTicker", [], root))
+
 # --- mobile pieces ---------------------------------------------------------
-mobile_component("MobilAna.html", "MobileHome")
+mobile_component("MobilAna.html", "MobileHome", transform=mobile_home_slider)
 mobile_component("MobilMuraciet.html", "MobileApply", fill_screen=True)
 
 # Mobile header = the header of the mobile home design
@@ -141,7 +182,7 @@ open(f"{OUT}/components/MobileMenu.jsx", "w").write(
 )
 
 # --- desktop pages ---------------------------------------------------------
-desktop_page("Main.html", "HomePage", "", mobile_comp="MobileHome")
+desktop_page("Main.html", "HomePage", "", mobile_comp="MobileHome", transform=home_slider)
 desktop_page("Muraciet.html", "ApplyPage", "muraciet", mobile_comp="MobileApply", title="Onlayn müraciət — Ombudsman")
 desktop_page("Haqqinda.html", "AboutPage", "haqqinda", title="Ombudsman haqqında")
 desktop_page("Xeberler.html", "NewsPage", "xeberler", title="Xəbərlər — Ombudsman")

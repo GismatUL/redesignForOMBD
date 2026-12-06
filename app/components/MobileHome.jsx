@@ -1,5 +1,7 @@
 import Link from "next/link";
 import MenuButton from "./MenuButton";
+import HeroSlider from "./HeroSlider";
+import NewsTicker from "./NewsTicker";
 
 export default function MobileHome() {
   return (
@@ -30,17 +32,10 @@ export default function MobileHome() {
       </header>
       {" "}
       <section style={{ background: "#0B2545", color: "#FFFFFF", padding: "36px 20px 32px", display: "flex", flexDirection: "column", gap: "18px" }}>
-        <span style={{ fontSize: "12px", fontWeight: "600", letterSpacing: "0.12em", textTransform: "uppercase", color: "#7FD3EA" }}>
-          {"İnsan hüquqlarının müdafiəsi"}
-        </span>
+        <HeroSlider compact />
         {" "}
-        <h1 style={{ margin: "0", fontSize: "34px", lineHeight: "1.12", fontWeight: "800", letterSpacing: "-0.02em" }}>
-          {"Hüququnuz pozulubsa, susmayın — bizə müraciət edin."}
-        </h1>
         {" "}
-        <p style={{ margin: "0", fontSize: "16px", lineHeight: "1.6", color: "#C9D6E5" }}>
-          {"Ombudsman dövlət orqanları və vəzifəli şəxslər tərəfindən hüquq pozuntuları ilə bağlı şikayətlərə baxır."}
-        </p>
+        {" "}
         {" "}
         <Link href="/muraciet/" style={{ background: "#0072A3", color: "#FFFFFF", fontWeight: "600", fontSize: "16px", padding: "15px", borderRadius: "10px", textAlign: "center" }}>
           {"Onlayn müraciət et"}
@@ -50,6 +45,7 @@ export default function MobileHome() {
           {"Hüquqlarınızı öyrənin"}
         </a>
       </section>
+      <NewsTicker />
       {" "}
       <section style={{ padding: "28px 16px", display: "flex", flexDirection: "column", gap: "10px", background: "#F3F6F9" }}>
         <h2 style={{ margin: "0 0 6px 4px", fontSize: "20px", fontWeight: "700" }}>
